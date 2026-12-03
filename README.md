@@ -1,6 +1,10 @@
-# Splinter ⚡
+# Splinter ⚡ (Project Discontinued)
 
 > An AI-powered, infinitely nestable task management application designed for deep focus and breaking down complex projects.
+
+> [!NOTE]
+> I had to halt development on this project. That's not bad news — in fact, it's good news, because I found exactly what I was trying to build. Turns out, what I was building was an outliner, and apps like Dynalist (built by the creators of Obsidian) and Workflowy already do exactly what I wanted.
+> **Lesson learned:** Do your market research thoroughly before setting out to build something that might already exist.
 
 ## Overview
 
